@@ -46,5 +46,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sajjalf23&theme=tokyo-night&hide_border=true" width="98%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajjalf23&theme=tokyo-night&hide_border=true" width="98%" />
 </p>
