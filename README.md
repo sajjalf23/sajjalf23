@@ -54,6 +54,9 @@ Currently exploring **AI inference engines, model optimization, lightweight lang
   <a href="https://www.kaggle.com/sajjalfatima">
     <img src="https://img.shields.io/badge/Kaggle-1a1b26?style=for-the-badge&logo=kaggle&logoColor=7dcfff" />
   </a>
+  <a href="https://huggingface.co/SAJJAL01">
+  <img src="https://img.shields.io/badge/Hugging%20Face-1a1b26?style=for-the-badge&logo=huggingface&logoColor=ff9d00" />
+</a>
 </p>
 
 ## GitHub Statistics
