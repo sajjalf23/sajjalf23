@@ -22,8 +22,11 @@
 
 ```
 ## About Me
-This is Sajjal Fatima. I am a final year student of Bachelor in Software Engineering at PUCIT FCIT University of the Punjab Lahore. 
-I am interested in Machine Learning and AI. I have worked on Human Activity Recognition using Video Data, Voice AI Assistants Speech to Text, Text to Speech, Voice Activity Detection, NLP and Deepfake video recognition. I am interested in learning Inference Engines and more about AIML.
+This is Sajjal Fatima. 
+I am a final year student of Bachelor in Software Engineering at PUCIT FCIT University of the Punjab Lahore. 
+I am interested in Machine Learning and AI. 
+I have worked on Human Activity Recognition using Video Data, Voice AI Assistants: Speech to Text, Text to Speech, Voice Activity Detection, NLP and Deepfake video recognition. 
+I am interested in learning Inference Engines and more about AIML.
 
 
 <p align="center">
